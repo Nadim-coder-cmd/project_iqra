@@ -28,7 +28,7 @@ import {Middle02} from '../components/middle-sections'
 import {Middle03} from '../components/middle-sections'
 import {CoursesMain} from '../components/middle-sections'
 import { useNavigate } from "react-router-dom";
-import { auto } from "@popperjs/core";
+
 
 
 export const Home = () => {
@@ -36,9 +36,9 @@ export const Home = () => {
 const navigate = useNavigate();
 
 const courses = [
-    { level: "Maktab-online", title: "Learn the basics", text: "Start your journey with the Quran.", link:"/beginners" },
-    { level: "Arabic", title: "Build on your skills", text: "Enhance your knowledge.", link:"/intermediate" },
-    { level: "Fiqh", title: "Master the subject", text: "Study of classical texts of jurists.", link:"/advanced" }
+    { level: "Maktab-online", title: "Learn the basics", text: "Start your journey with the Quran.", link:"/maktab" },
+    { level: "Arabic", title: "Build on your skills", text: "Enhance your knowledge.", link:"/arabic" },
+    { level: "Fiqh", title: "Master the subject", text: "Study of classical texts of jurists.", link:"/fiqh" }
   ];
 
   return (
@@ -141,7 +141,7 @@ return(
 
 );}
 
-export function Beginners(){
+export function Maktab(){
     return(
        <div className="container">
       {/* Navbar */}
@@ -164,7 +164,7 @@ export function Beginners(){
     );
   }
 
-export function Intermediate(){
+export function Arabic(){
     return(
        <div className="container">
       {/* Navbar */}
@@ -181,7 +181,7 @@ export function Intermediate(){
     );
 }   
 
-export function Advanced(){
+export function Fiqh(){
     return(
        <div className="container">
       {/* Navbar */}

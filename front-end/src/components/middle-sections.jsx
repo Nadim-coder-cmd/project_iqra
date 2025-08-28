@@ -188,29 +188,29 @@ return(
     <div className="content-row"> 
         {/* <div className="image-section"style={{backgroundImage:`url(${img3})`}}/> */}
          <div className="image-section">
-         <img className="nav-course" src={img3} alt="no image found" onClick={()=>navigate("/beginners")} />
+         <img className="nav-course" src={img3} alt="no image found" onClick={()=>navigate("/maktab")} />
          </div>
    </div>
 
    <div className="content-row">
                 {/* Right Column */}
                 <div className="image-section">
-                    <img className="nav-course" src={img5} onClick={()=>navigate("/intermediate")} alt="no image found" />
+                    <img className="nav-course" src={img5} onClick={()=>navigate("/arabic")} alt="no image found" />
                 </div>
 
                 <div className="image-section">
-                    <img className="nav-course" src={img2} onClick={()=>navigate("/intermediate")} alt="no image found" />
+                    <img className="nav-course" src={img2} onClick={()=>navigate("/arabic")} alt="no image found" />
                 </div>
     </div>  
 
     <div className="content-row">
                 {/* Right Column */}
                 <div className="image-section">
-                    <img className="nav-course" src={img4} onClick={()=>navigate("/advanced")} alt="no image found" />
+                    <img className="nav-course" src={img4} onClick={()=>navigate("/fiqh")} alt="no image found" />
                 </div>
 
                 <div className="image-section">
-                    <img className="nav-course" src={img6} onClick={()=>navigate("/advanced")} alt="no image found" />
+                    <img className="nav-course" src={img6} onClick={()=>navigate("/fiqh")} alt="no image found" />
                 </div>
     </div> 
 
