@@ -1,10 +1,11 @@
 import React from "react";
 
-import lo from '../images/quran.jpg';
-import img from '../images/iqra.webp';
+import img1 from '../images/quran.jpg';
+
 import img2 from '../images/hidaya-tun-nahw.jpeg';
 import img3 from '../images/background_01.jpg'
-import img4 from '../images/img4.jpg'
+import img4 from '../images/fiqh1.jpg'
+
 
 import '../App.css';
 
@@ -12,12 +13,17 @@ import Button from 'react-bootstrap/Button';
 import Card from 'react-bootstrap/Card';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import Carousel from 'react-bootstrap/Carousel';
+
 import { DashboardNav } from "../components/navbar";
+
 import {Header1} from '../components/header'
 import {Header2} from '../components/header'
 import {Header3} from '../components/header'
+import {Header4} from '../components/header'
+import {Header5} from '../components/header'
 
 
+import {Title01} from '../components/section-titles'
 import {Title02} from '../components/section-titles'
 import {Title03} from '../components/section-titles'
 import {Title04} from '../components/section-titles'
@@ -27,7 +33,9 @@ import {Middle01} from '../components/middle-sections'
 import {Middle02} from '../components/middle-sections'
 import {Middle03} from '../components/middle-sections'
 import {CoursesMain} from '../components/middle-sections'
-import { useNavigate } from "react-router-dom";
+import {Middle05} from '../components/middle-sections'
+
+import {useNavigate} from "react-router-dom";
 
 
 
@@ -42,7 +50,7 @@ const courses = [
   ];
 
   return (
-    <div className="container">
+    <div className="container-fluid px-0">
       {/* Navbar */}
       
       <DashboardNav/>
@@ -51,53 +59,51 @@ const courses = [
      <Header1/>
         
 
-      {/* Courses Section */}
-      <div className="top text-center my-4">
-        <h1>Our Featured Courses</h1>
-      </div>
+      {/*  Section Title */}
+      <Title05/>
 
-
+       {/*  Featured courses display */}
     <Carousel  className="my-4" style={{backgroundImage:`url(${img3})`}}>
     <Carousel controls={true}>
    <Carousel.Item>
 
     
     <img
-      className="d-block w-300"
-      src={lo}   // first image (quran.jpg)
+      className="d-bimg1ck w-300"
+      src={img1}   // first image (quran.jpg)
       alt="Quran"
       style={{ width:300, objectFit: "cover" }}
     />
     <Carousel.Caption className="caption-top">
-      <h3  style={{color:"black"}}>Learn Quran</h3>
-      <p  style={{color:"black"}}>Start your journey with the holy Quran.</p>
+      <h3  style={{coimg1r:"black"}}>Learn Quran</h3>
+      <p  style={{coimg1r:"black"}}>Start your journey with the holy Quran.</p>
     </Carousel.Caption>
   </Carousel.Item>
 
   <Carousel.Item>
     <img
-      className="d-block w-300"
+      className="d-bimg1ck w-300"
       src={img2}   // second image (iqra.webp)
       alt="Iqra Foundation"
       style={{width:300, objectFit: "cover" }}
     />
      
     <Carousel.Caption className="caption-top">
-      <h3 style={{color:"black"}}>Arabic</h3>
-      <p style={{color:"black"}}>Enhance/refine your basic level of Arabic.</p>
+      <h3 style={{coimg1r:"black"}}>Arabic</h3>
+      <p style={{coimg1r:"black"}}>Enhance/refine your basic level of Arabic.</p>
     </Carousel.Caption>
   </Carousel.Item>
 
   <Carousel.Item>
     <img
-      className="d-block w-300"
-      src="https://www.louayfatoohi.com/wp-content/uploads/110904-meaning-fiqh.jpg" // example external image
+      className="d-bimg1ck w-300"
+      src={img4} // example external image
       alt="Courses"
       style={{ width:500, objectFit: "cover" }}
     />
     <Carousel.Caption>
-      <h3 style={{color:"black"}}>Fiqh</h3>
-      <p style={{color:"black", paddingLeft:200}}>Gain a better grasp at jurisprudence of Worship/Transactions</p>
+      <h3 style={{coimg1r:"black"}}>Fiqh</h3>
+      <p style={{coimg1r:"black", paddingLeft:200}}>Gain a better grasp at jurisprudence of Worship/Transactions</p>
     </Carousel.Caption>
   </Carousel.Item>
   </Carousel>
@@ -105,23 +111,24 @@ const courses = [
 
 
       
-      <div className="App d-flex flex-wrap gap-3 justify-content-center" style={{backgroundImage:`url(${img3})`}}>
-        {courses.map((course, index) => (
-          <Card className="text-center shadow-sm" style={{ width: "28rem" }} key={index}>
-            <Card.Header>{course.level}</Card.Header>
-            <Card.Body>
-              <Card.Title>{course.title}</Card.Title>
-              <Card.Text>{course.text}</Card.Text>
-              <Button  variant="primary" onClick={() => navigate(course.link)}>Learn more</Button>
-            </Card.Body>
-            <Card.Footer className="text-muted"></Card.Footer>
-          </Card>
-          
-        ))}
-
-
-
-      </div>
+      <div className="course-cards d-flex flex-wrap justify-content-center gap-4 py-5">
+  {courses.map((course, index) => (
+    <Card key={index} className="custom-card shadow-lg border-0" style={{ width: '22rem' }}>
+      <Card.Header className="custom-card-header text-color text-center">
+        <h5 className="mb-0">{course.level}</h5>
+      </Card.Header>
+      <Card.Body className="custom-card-body d-flex flex-column justify-content-between">
+        <div>
+          <Card.Title className="text-dark">{course.title}</Card.Title>
+          <Card.Text className="text-secondary">{course.text}</Card.Text>
+        </div>
+        <Button variant="dark" onClick={() => navigate(course.link)} className="mt-3">
+          Program Details
+        </Button>
+      </Card.Body>
+    </Card>
+  ))}
+</div>
    
     </div>
   );
@@ -134,7 +141,7 @@ return(
 
 <DashboardNav/>
 <Header1/>
-<Title02/>
+<Title01/>
 <CoursesMain/>
 
 </div>
@@ -146,12 +153,12 @@ export function Maktab(){
        <div className="container">
       {/* Navbar */}
      
-      <DashboardNav/>
+    <DashboardNav/>
     {/* Welcome Section */}
      <Header2/>
-   <Title03/>
+     <Title02/>
 
-    <Middle01/>
+     <Middle01/>
       
 
 
@@ -174,7 +181,7 @@ export function Arabic(){
 
       {/* Welcome Section */}
     <Header3/>
-   <Title04/>
+   <Title03/>
       {/* Courses Section */}
       <Middle02/>
     </div>
@@ -189,13 +196,9 @@ export function Fiqh(){
       <DashboardNav/> 
 
       {/* Welcome Section */}
-      <div className="welcome">
-        
-          <h1>Welcome to</h1>
-          <img src={img} alt="Iqra Logo" style={{ width: 250 }} />
-        </div>
-{/* Section Title */}
-      <Title05/>
+      <Header4/>
+    {/* Section Title */}
+      <Title04/>
       {/* Courses Section */}
       <Middle03/>
         </div>
@@ -203,19 +206,19 @@ export function Fiqh(){
 } 
 
 export function About(){
+  
 return (
-    <div className="container">
+  
+    <div className="container-fluid px-0">
       {/* Navbar */}
-    
-      <DashboardNav/>
- 
+      <DashboardNav />
+
       {/* Welcome Section */}
-      <div className="welcome">
-        
-          <h1>About us</h1>
-          <img src={img} alt="Iqra Logo" style={{ width: 250 }} />
-        </div>
-        <p style={{textAlign:"center", fontSize:18}}>Iqra foundation aims to deliver traditional Islamic knowledge to students (Children and Adults alike) <br/> who are unable to attend full time classes due to other occupations. <br/> The Shaykh, has completed his formal education and training in the traditional Islamic Sciences <br/> from the well known seminary situated in Bury, UK. He received ijaazah (permission) in hadeeth <br/> and the other Sciences from scholars of high calibre, including <br/> Shaykh Yusuf Motala (RA), Mufti Shabbir Ahmed, and Shaykh Abdur Raheem Limbada. He holds extensive experience (10+ years) in the field of teaching, <br/> and has expertise in the sciences of Hadeeth/Tafseer/Arabic</p>
-        </div>
-);}
+      <Header5/>
+
+      {/* Our Vision Section */}
+      <Middle05/>
+      </div>
+  );
+}
 

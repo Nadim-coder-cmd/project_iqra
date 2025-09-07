@@ -379,7 +379,7 @@ return(
                 </div>
 
                 <div className="image-section">
-                    <img className="nav-course" src={img2} onClick={()=>navigate("/arabic")} alt="no image found" />
+                    <img className="nav-course" src={img3} onClick={()=>navigate("/arabic")} alt="no image found" />
                 </div>
     </div>  
 
@@ -399,4 +399,34 @@ return(
 );
 
 
+}
+
+export function Middle05(){
+    const navigate=useNavigate();
+    return(
+        <div>
+<div className="section">
+        <h2 className="section-title">Our Vision</h2>
+        <p className="section-text">
+          At Iqra Foundation, our vision is to make traditional Islamic education accessible to Muslims 
+          around the world — especially those who are unable to dedicate full-time hours to study due to 
+          work, family, or other responsibilities. We aim to create flexible, high-quality educational 
+          programs that allow individuals to deepen their understanding of the traditional Islamic Sciences without compromising 
+          their daily obligations. We plan to start with both basic/intermediate courses in Arabic and Fiqh (Islamic Jurisprudence) for those with little or no knowledge whatsoever
+          and for those who wish to futher their existing basic kowledge in these two subjects. See <a onClick={() => navigate("/courses")} style={{ cursor: "pointer", color: "#0d6efd", textDecoration: "underline" }}>Courses Page</a> for more details
+        </p>
+      </div>
+
+      {/* Future Plans Section */}
+      <div className="section alt-bg">
+        <h2 className="section-title">Future Plans</h2>
+        <p className="section-text">
+          Looking ahead, based on progress and outcome of students and their interests, we plan to expand our offerings by introducing more 
+          structured/advanced online courses in subjects of Tafseer/Hadith/Aqeedah, short 1-3 days crash courses on selected readings, and other programs inshallah.
+          We are also working towards partnerships with other educational institutions/social services to broaden our reach and support community-based learning 
+          hubs for those who prefer hybrid learning models.
+        </p>
+      </div>
+    </div>
+    );
 }

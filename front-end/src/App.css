@@ -5,6 +5,7 @@
   padding-inline: start;
 } */
 
+
 #nav{
   cursor:pointer
 }
@@ -13,43 +14,111 @@
   cursor:pointer
 }
 
-.welcome{
+/* .welcome{
   height:300px;
   background-color: darkolivegreen;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
+} */
+
+
+/* Enhanced About Section */
+.welcome {
+  min-height: 400px;
+  background: linear-gradient(rgba(34, 49, 63, 0.85), rgba(34, 49, 63, 0.85)),
+               url('./images/background_01.jpg') center/cover no-repeat; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+/* Text in Welcome */
+.about-text {
+  font-size: 1.1rem;
+  max-width: 800px;
+  line-height: 1.7;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #f0f0f0;
+}
+
+/* General Section Styling */
+.section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+  text-align: center;
+  background-color: #f9f9f9;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: darkolivegreen;
+  font-weight: bold;
+  text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.7);
+}
+
+.section-text {
+  font-size: 1.1rem;
+  line-height: 2;
+  color: #333;
+  font-family: 'Georgia', serif;
+}
+
+/* Alternate background for contrast */
+/* .alt-bg {
+  background-color: #f9f9f9;
+} */
+
+/*section-title-Featured Courses */
+
+.section-title2 {
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+  padding-left: 8rem;
+  margin-top: 3rem;
+  min-width: 75%;
+  /* margin-bottom: 0; */
+  /* text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.7); */
 }
 
 /* src/components/VideoHeader.css */
 .video-header {
   position: relative;
-  width: 100%;
+   width: 100%; 
   height: 65vh; /* half screen header */
   overflow: hidden;
+  background: linear-gradient(rgba(34, 49, 63, 0.85), rgba(34, 49, 63, 0.85)),
+               url('./images/background_01.jpg') center/cover no-repeat; 
+                 
+
 }
 
 .video-header::before {
-  content: "";
-  position: absolute;
+   /* content: "";  */
+   position: absolute;
   top: 0;
   left: 0;
   height: 100%;
-  width: 100%;
-  background: rgba(0, 0, 0, 0.4); /* dark overlay */
-  z-index: 0;
-}
+  width: 100%; 
+   background: rgba(0, 0, 0, 0.4); /* dark overlay */
+  z-index: 0;  
+} 
 
 
 .background-video {
   position: absolute;
   top: 50%;
   left: 50%;
-  min-width: 95%;
+  min-width: 75%;
   min-height: 95%;
-  
- 
   transform: translate(-50%, -50%);
  
 }
@@ -70,25 +139,37 @@
   width:25% ;
 }
 
+/* .custom-card-header {
+  background: #37a744;  Dark background 
+  /* font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+  font-size: 1.2rem;
+  padding: 1rem;
+} */
 
-.App {
-  text-align: center;
+.custom-card-body {
+  background-image: linear-gradient(180deg, #e7ecf0, #869257);
+  padding: 2rem;
+  min-height: 250px;
 }
 
-.top {
-margin-left: 500;
+.course-cards {
+  background-color: #3a547b;
+  padding-top: 2rem;
+  padding-bottom: 4rem;
 }
 
-.App-logo {
+
+
+ .App-logo {
   height: 40vmin;
   pointer-events: none;
 }
 
-.card{
+/* .card{
   position: absolute;
   top:100px;
   left: 100px;
-}
+} */
 
 /**@media (prefers-reduced-motion: no-preference) {
   .App-logo {
@@ -134,7 +215,7 @@ margin-left: 500;
 }
 
 .section-title-enhanced {
-    background: linear-gradient(90deg, #dbe6f6, #c5796d);
+    background: linear-gradient(90deg, #dbe6f6, #282e82);
     padding: 30px 10px;
     border-radius: 12px;
     margin-top: 20px;
